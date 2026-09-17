@@ -1,0 +1,10 @@
+# Never commit captured handshakes (sensitive) or big wordlists
+*.22000
+*.cap
+*.pcap
+*.pcapng
+*.hccapx
+rockyou*.txt
+wpa_master.txt
+*.tar.gz
+crack.log
