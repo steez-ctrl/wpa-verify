@@ -8,3 +8,7 @@ rockyou*.txt
 wpa_master.txt
 *.tar.gz
 crack.log
+
+# Python bytecode
+__pycache__/
+*.pyc
